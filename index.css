@@ -1,0 +1,65 @@
+<!-- Targets all the spacing in the website and turns them to zero --->
+
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+.month {
+    text-align: center;
+    border: 1px solid;
+    margin: 0;
+    height: 15vh;
+    font-size: 80px;
+    padding-top: 2vh;
+    background-image: url(/pics/pit.jpg);
+    font-family: cursive;
+    color: #ECD0EC;
+}
+
+.calenda {
+    border: 1px solid black;
+    height: 80vh;
+}
+
+.table {
+    border: 2px solid black;
+    height: 80vh;
+    width: 100%;
+
+}
+
+.header {
+    border: 2px solid black;
+    height: 10vh;
+    width: 10%;
+    background-color: #F3C8DD;
+}
+
+.rows {
+    border: 1px solid black;
+    height: 10vh;
+    text-align: center;
+    background-color:  #F3C8DD;
+    font-weight: bolder;
+}
+
+.holiday {
+    position: absolute;
+    right: 90px
+}
+
+body {
+    background-image: url(/pics/butterfly.jpg);
+}
+
+.pop {
+    color: #4B1533;   
+}
+
+a:visited {
+    color: #110320;
+  background-color: transparent;
+  text-decoration: none;
+}
